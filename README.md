@@ -4,16 +4,6 @@
 </p>
 
 <!-- TYPING ANIMATION (CENTERED) -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=VT323&weight=400&size=32&pause=1000&color=00FF41¢er=true&vCenter=true&width=700&height=55&lines=%3E+executing+kaveez.exe...;Hi+I'm+Kaveesha+Theekshana;Software+Engineering+Undergraduate" alt="Typing SVG" />
-</p>]
-
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=24&pause=1000&color=00F5D4¢er=true&vCenter=true&width=700&height=55&lines=%3E+executing+kaveez.exe...;Hi+I'm+Kaveesha+Theekshana;Software+Engineering+Undergraduate" alt="Typing SVG" />
-</p>
-
-
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Share+Tech+Mono&weight=400&size=28&pause=1000&color=FF003C¢er=true&vCenter=true&width=700&height=55&lines=%3E+executing+kaveez.exe...;Hi+I'm+Kaveesha+Theekshana;Software+Engineering+Undergraduate" alt="Typing SVG" />
