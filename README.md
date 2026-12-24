@@ -4,9 +4,10 @@
 </p>
 
 <!-- TYPING ANIMATION (CENTERED) -->
+<!-- TYPING ANIMATION (CENTERED) -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=00FF9D¢er=true&vCenter=true&width=500&lines=%3E+executing+kaveez.exe...;Hi%2C+I'm+Kaveesha+Theekshana;Software+Engineering+Undergraduate;Full-Stack+Web+%26+Bot+Developer;Linux+%7C+Networking+%7C+Automation" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=1000&color=00FF9D¢er=true&vCenter=true&width=550&height=45&lines=%3E+executing+kaveez.exe...;Hi+I'm+Kaveesha+Theekshana;Software+Engineering+Undergraduate;Full-Stack+Web+and+Bot+Developer" alt="Typing SVG" />
   </a>
 </p>
 
