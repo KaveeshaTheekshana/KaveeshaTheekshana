@@ -4,9 +4,8 @@
 </p>
 
 <!-- TYPING ANIMATION (CENTERED) -->
-<!-- TYPING ANIMATION (CENTERED) -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&pause=1000&color=00FF9D¢er=true&vCenter=true&width=550&height=45&lines=%3E+executing+kaveez.exe...;Hi+I'm+Kaveesha+Theekshana;Software+Engineering+Undergraduate" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=VT323&weight=400&size=32&pause=1000&color=00FF41¢er=true&vCenter=true&width=700&height=55&lines=%3E+executing+kaveez.exe...;Hi+I'm+Kaveesha+Theekshana;Software+Engineering+Undergraduate" alt="Typing SVG" />
 </p>
 
 <!-- CODING GIF (CENTERED) -->
