@@ -1,6 +1,6 @@
 <!-- HEADER BANNER -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:064e3b,100:00ff9d&height=200§ion=header&text=KAVEESHA%20THEEKSHANA&fontSize=38&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=root@kaveez.exe%20~%20Software%20Engineering%20Undergraduate&descAlignY=60&descSize=16" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=shark&color=0:000000,60:022c22,100:00ff9d&height=200§ion=header&text=KAVEESHA%20THEEKSHANA&fontSize=38&fontColor=00ff9d&animation=blinking&fontAlignY=40&desc=root@kaveez.exe%20~%20Software%20Engineering%20Undergraduate&descAlignY=62&descSize=16&descColor=e2e8f0" />
 </p>
 
 <!-- TYPING ANIMATION (CENTERED) -->
