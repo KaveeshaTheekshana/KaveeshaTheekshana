@@ -15,13 +15,6 @@
 </p>
 
 
-
-
-
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,50:064e3b,100:10b981&height=210§ion=header&text=kaveez.exe&fontSize=55&fontColor=00ff9d&animation=twinkling&fontAlignY=38&desc=Kaveesha%20Theekshana%20%7C%20Software%20Engineering%20Undergraduate&descAlignY=62&descSize=16&descColor=ffffff" />
-</p>
-
 <br/>
 
 <!-- TERMINAL ABOUT ME SECTION -->
