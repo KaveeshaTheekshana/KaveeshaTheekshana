@@ -1,13 +1,31 @@
-## Hi there 👋
+<!-- HEADER BANNER -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:064e3b,100:00ff9d&height=200§ion=header&text=KAVEESHA%20THEEKSHANA&fontSize=38&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=root@kaveez.exe%20~%20Software%20Engineering%20Undergraduate&descAlignY=60&descSize=16" />
+</p>
 
+<!-- TYPING ANIMATION (CENTERED) -->
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=00FF9D¢er=true&vCenter=true&width=500&lines=%3E+executing+kaveez.exe...;Hi%2C+I'm+Kaveesha+Theekshana;Software+Engineering+Undergraduate;Full-Stack+Web+%26+Bot+Developer;Linux+%7C+Networking+%7C+Automation" alt="Typing SVG" />
+  </a>
+</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:00ff9d&height=200&section=header&text=Kaveesha%20Theekshana&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=kaveez.exe%20%7C%20Software%20Engineering%20Undergraduate&descAlignY=58&descSize=18" />
+<!-- CODING GIF (CENTERED) -->
+<p align="center">
+  <img width="300" src="https://raw.githubusercontent.com/KaveeshaTheekshana/KaveeshaTheekshana/main/coding.gif" alt="Coding Animation" />
+</p>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=%3E+executing+kaveez.exe...;Hi%2C+I'm+Kaveesha+Theekshana;Software+Engineering+Undergraduate" alt="Typing SVG" /></a>
+<br/>
 
+<!-- TERMINAL ABOUT ME SECTION -->
+```bash
+$ whoami
+> Kaveesha Theekshana (alias: kaveez.exe)
 
-<img align="right" width="250" src="https://raw.githubusercontent.com/KaveeshaTheekshana/KaveeshaTheekshana/main/coding.gif" alt="Coding Animation" />
-
-
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:00ff9d&height=120&section=footer" />
+$ cat profile.json
+{
+  "role": "Software Engineering Undergraduate & Freelancer",
+  "focus": ["Full-Stack Web Dev", "Automation Bots", "VPS & Networking"],
+  "os": ["Kali Linux", "Windows"],
+  "current_status": "Building cool stuff & breaking things to learn"
+}
